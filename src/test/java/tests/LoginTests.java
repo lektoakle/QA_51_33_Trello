@@ -5,7 +5,6 @@ import manager.AppManager;
 import org.testng.annotations.Test;
 import pages.HomePage;
 import pages.LoginPage;
-import utils.PropertiesReader;
 import static utils.PropertiesReader.*;
 
 public class LoginTests extends AppManager {

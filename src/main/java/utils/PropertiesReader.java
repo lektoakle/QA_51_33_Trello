@@ -1,7 +1,5 @@
 package utils;
 
-import com.google.j2objc.annotations.Property;
-
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.IOException;
