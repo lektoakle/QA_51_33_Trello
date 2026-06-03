@@ -2,7 +2,9 @@ package tests;
 
 import dto.User;
 import manager.AppManager;
+import org.testng.Assert;
 import org.testng.annotations.Test;
+import pages.BoardsPage;
 import pages.HomePage;
 import pages.LoginPage;
 import static utils.PropertiesReader.*;
@@ -17,9 +19,9 @@ public class LoginTests extends AppManager {
                 .password(getProperty("base.properties", "password"))
                 .build();
 
-        System.out.println(user);
         new HomePage(getDriver()).clickBtnLogin();
         new LoginPage(getDriver()).login(user);
+        Assert.assertTrue(new BoardsPage(getDriver()).isBoardsUrlValid("boards"));
 
 
     }
